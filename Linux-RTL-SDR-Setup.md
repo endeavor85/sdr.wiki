@@ -116,6 +116,12 @@ Dependencies:
 
 > run `python ~/sdr/RTLSDR-Scanner/src/rtlsdr_scan_diag.py` to test for missing libraries.
 
+#### Run Scanner (with GUI)
+
+````sh
+python ~/sdr/RTLSDR-Scanner/src/rtlsdr_scan.py
+````
+
 #
 
 - download from GitHub
