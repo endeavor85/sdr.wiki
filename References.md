@@ -25,4 +25,4 @@ http://gnuradio.org/redmine/projects/gnuradio/wiki
 
 ## Antennas
 
-- [ADS-B](http://www.lll.lu/~edward/edward/adsb/antenna/ADSBantenna.html)
+- [ADSB J-Pole](http://www.lll.lu/~edward/edward/adsb/antenna/ADSBantenna.html)
