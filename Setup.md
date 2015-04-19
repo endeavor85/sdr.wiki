@@ -1,14 +1,16 @@
 **Environment**: *VirtualBox guest (32-bit) running Ubuntu 14.10 Desktop*
 
-## RTL-SDR Setup
-
-> Reference: [rtl-sdr](http://sdr.osmocom.org/trac/wiki/rtl-sdr)
+We'll be putting all the sdr-related things in a `~/sdr` directory.
 
 - create `sdr` directory
     ```
     mkdir ~/sdr
     cd ~/sdr
     ```
+
+## RTL-SDR Setup
+
+> Reference: [rtl-sdr](http://sdr.osmocom.org/trac/wiki/rtl-sdr)
 
 - install [libusb-1.0](http://www.libusb.org/wiki/libusb-1.0)
     ```
