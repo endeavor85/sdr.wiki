@@ -1,18 +1,10 @@
-## Everything
-
 ### rtl-sdr.com
 http://www.rtl-sdr.com
 
+[`rtl-sdr` library](http://sdr.osmocom.org/trac/wiki/rtl-sdr)
+
 ### GNU Radio
 http://gnuradio.org/redmine/projects/gnuradio/wiki
-
-## Libraries
-
-- [`rtl-sdr`](http://sdr.osmocom.org/trac/wiki/rtl-sdr)
-
-### Scanners
-
-- [`gr-scan`](http://www.techmeology.co.uk/gr-scan/)
 
 ## ADS-B
 
@@ -24,3 +16,7 @@ http://gnuradio.org/redmine/projects/gnuradio/wiki
 
 - [`dump1090`](http://planeplotter.pbworks.com/Dump1090)
 - [`planeplotter`](http://planeplotter.pbworks.com/w/page/17117302/FrontPage)
+
+## ACARS
+
+- [ACARS decoder library](http://sourceforge.net/projects/acarsdec/)
