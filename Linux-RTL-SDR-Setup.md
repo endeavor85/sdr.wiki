@@ -96,10 +96,24 @@ cd ~/sdr
 
 Dependencies:
 - `gnuradio`
+
+    ```sh
+    sudo apt-get install gnuradio
+    ```
+
 - `osmosdr`
 - `gnuradio-core`
 - `gnuradio-osmosdr`
-- `boost_system`
+
+    ```sh
+    sudo apt-get install gr-osmosdr
+    ```
+
+- `boost` C++ Libraries
+
+    ```sh
+    sudo apt-get install libboost-all-dev
+    ````
 
 #
 
