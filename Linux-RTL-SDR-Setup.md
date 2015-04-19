@@ -87,6 +87,51 @@ cd ~/sdr
     ./dump1090 --interactive
     ```
 
+## `pyrtlsdr` Setup
+
+> Reference [[https://github.com/roger-/pyrtlsdr]]
+
+Python wrappers for `rtlsdr`.
+
+- download from GitHub
+
+    ```sh
+    cd ~/sdr
+    git clone https://github.com/roger-/pyrtlsdr.git
+    ```
+
+- install
+
+    ```sh
+    cd pyrtlsdr
+    sudo python setup.py install
+    ```
+
+## `RTL-SDR Scanner` Setup
+
+> Reference: [[https://github.com/EarToEarOak/RTLSDR-Scanner]]
+
+Dependencies:
+- `pyrtlsdr`
+
+> run `python ~/sdr/RTLSDR-Scanner/src/rtlsdr_scan_diag.py` to test for missing libraries.
+
+#
+
+- download from GitHub
+
+    ```sh
+    cd ~/sdr
+    git clone https://github.com/EarToEarOak/RTLSDR-Scanner.git
+    ```
+
+- install
+
+    ```sh
+    cd RTLSDR-Scanner
+    sudo python setup.py install
+    ```
+
 ----------
 
 - mount VM shared drive
