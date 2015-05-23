@@ -43,5 +43,4 @@ http://gnuradio.org/redmine/projects/gnuradio/wiki
 - [RTL-SDR TUTORIAL: RECEIVING NOAA WEATHER SATELLITE IMAGES](http://www.rtl-sdr.com/rtl-sdr-tutorial-receiving-noaa-weather-satellite-images/)
 - [RTL-SDR TUTORIAL: RECEIVING METEOR-M N2 LRPT WEATHER SATELLITE IMAGES WITH AN RTL-SDR](http://www.rtl-sdr.com/rtl-sdr-tutorial-receiving-meteor-m-n2-lrpt-weather-satellite-images-rtl-sdr/)
 - [RTL-SDR TUTORIAL: DECODING METEOR-M2 WEATHER SATELLITE IMAGES IN REAL-TIME WITH AN RTL-SDR](http://www.rtl-sdr.com/rtl-sdr-tutorial-decoding-meteor-m2-weather-satellite-images-in-real-time-with-an-rtl-sdr/)
-
 - [Recieving-Meteor-M-N2-in-Realtime (pdf)](http://rtlsdrblog.rtlsdrblog.netdna-cdn.com/wp-content/uploads/2015/05/Recieving-Meteor-M-N2-in-Realtime.pdf)
