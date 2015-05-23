@@ -33,3 +33,7 @@ http://gnuradio.org/redmine/projects/gnuradio/wiki
 
 - [Space Frequency Listing, 137-138 MHz, Downlink](http://www.svengrahn.pp.se/trackind/freqlist/SpaceFreq4.htm)
 - [Satellite Radio Frequencies](http://www.zarya.info/Frequencies/Frequencies136.php)
+
+### Weather Satellites
+
+- [METEOR-M 2](http://www.satview.org/?sat_id=40069U) - Weather Imagery (Russian)
