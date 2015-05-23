@@ -36,4 +36,4 @@ http://gnuradio.org/redmine/projects/gnuradio/wiki
 
 ### Weather Satellites
 
-- :ru: [METEOR-M 2](http://www.satview.org/?sat_id=40069U) - Weather Imagery (Russian)
+- [METEOR-M 2](http://www.satview.org/?sat_id=40069U) :ru: - Weather Imagery (Russian)
