@@ -21,3 +21,15 @@ http://gnuradio.org/redmine/projects/gnuradio/wiki
 ## ACARS
 
 - [ACARS decoder library](http://sourceforge.net/projects/acarsdec/)
+
+## Satellites
+
+### Tracking
+
+- [Orbitron](http://www.stoff.pl/)
+- [TLE (latest, .zip)](http://www.stoff.pl/tle/tle.zip)
+
+### Frequencies
+
+- [Space Frequency Listing, 137-138 MHz, Downlink](http://www.svengrahn.pp.se/trackind/freqlist/SpaceFreq4.htm)
+- [Satellite Radio Frequencies](http://www.zarya.info/Frequencies/Frequencies136.php)
