@@ -37,6 +37,7 @@ http://gnuradio.org/redmine/projects/gnuradio/wiki
 ### Weather Satellites
 
 - [METEOR-M 2](http://www.satview.org/?sat_id=40069U) :ru: - Weather Imagery (Russian)
+- [NOAA Guide for Building Receiving Stations](http://noaasis.noaa.gov/NOAASIS/pubs/Users_Guide-Building_Receive_Stations_March_2009.pdf)
 
 #### Decoding Imagery
 
