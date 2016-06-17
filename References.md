@@ -32,6 +32,7 @@ http://gnuradio.org/redmine/projects/gnuradio/wiki
 ### Tracking
 
 - [Orbitron](http://www.stoff.pl/)
+- [Gpredict](http://gpredict.oz9aec.net/)
 - [TLE (latest, .zip)](http://www.stoff.pl/tle/tle.zip)
 
 ### Frequencies
