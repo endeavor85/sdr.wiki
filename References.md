@@ -4,7 +4,10 @@ http://www.rtl-sdr.com
 [`rtl-sdr` library](http://sdr.osmocom.org/trac/wiki/rtl-sdr)
 
 ### GNU Radio
-http://gnuradio.org/redmine/projects/gnuradio/wiki
+
+- [Wiki](http://gnuradio.org/redmine/projects/gnuradio/wiki)
+- [ADS-B Decoder](https://github.com/bistromath/gr-air-modes)
+- [802.11 OFDM Receiver (pdf)](http://conferences.sigcomm.org/sigcomm/2013/papers/srif/p9.pdf)
 
 ### FCC Frequency Allocation
 
