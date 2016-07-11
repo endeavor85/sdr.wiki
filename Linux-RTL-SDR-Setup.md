@@ -16,32 +16,33 @@ We'll be putting all the sdr-related things in a `~/sdr` directory.
 - install [libusb-1.0](http://www.libusb.org/wiki/libusb-1.0)
 
     ```sh
-    sudo apt-get install libusb-1.0
+    sudo apt install libusb-1.0
     ```
 
 - install [git](http://git-scm.com/)
 
     ```sh
-    sudo apt-get install git
+    sudo apt install git
     ```
 
 - download, build, and install [rtl-sdr](http://git.osmocom.org/rtl-sdr/)
-
-    ```sh
-    # clone git repository
-    git clone git://git.osmocom.org/rtl-sdr.git
-    
-    # build
-    cd rtl-sdr
-    mkdir build
-    cd build
-    cmake ../ -DINSTALL_UDEV_RULES=ON
-    make
-
-    # install
-    sudo make install
-    sudo ldconfig
-    ```
+  - clone git repository
+        ```sh
+        $ git clone git://git.osmocom.org/rtl-sdr.git
+        ```
+  - build
+        ```sh
+        $ cd rtl-sdr
+        $ mkdir build
+        $ cd build
+        $ cmake ../ -DINSTALL_UDEV_RULES=ON
+        $ make
+        ```
+  - install
+        ```sh
+        $ sudo make install
+        $ sudo ldconfig
+        ```
 
 ## GNU Radio Setup
 
