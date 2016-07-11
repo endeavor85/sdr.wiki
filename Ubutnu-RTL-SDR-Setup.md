@@ -1,4 +1,4 @@
-**Environment**: *VirtualBox guest (32-bit) running Ubuntu 14.10 Desktop*
+**Environment**: *VirtualBox guest (62-bit) running Ubuntu 16.04 Desktop*
 
 We'll be putting all the sdr-related things in a `~/sdr` directory.
 
