@@ -27,10 +27,12 @@ We'll be putting all the sdr-related things in a `~/sdr` directory.
 
 - download, build, and install [rtl-sdr](http://git.osmocom.org/rtl-sdr/)
   - clone git repository
-        ```sh
-        $ git clone git://git.osmocom.org/rtl-sdr.git
-        ```
+
+    ```sh
+    $ git clone git://git.osmocom.org/rtl-sdr.git
+    ```
   - build
+
         ```sh
         $ cd rtl-sdr
         $ mkdir build
@@ -39,6 +41,7 @@ We'll be putting all the sdr-related things in a `~/sdr` directory.
         $ make
         ```
   - install
+
         ```sh
         $ sudo make install
         $ sudo ldconfig
