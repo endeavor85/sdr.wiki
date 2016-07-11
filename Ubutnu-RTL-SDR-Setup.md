@@ -63,6 +63,24 @@ $ cd ~/sdr
     $ sudo apt install gnuradio
     ```
 
+- download, build, and install [gr-osmosdr](http://sdr.osmocom.org/trac/wiki/GrOsmoSDR) (GNU Radio blocks for RTL-SDR)
+
+    ```sh
+    $ git clone git://git.osmocom.org/gr-osmosdr
+    $ cd gr-osmosdr
+    $ mkdir build
+    $ cd build/
+    $ cmake ../
+    ```
+
+    - you should see `Osmocom RTLSDR` listed under `gr-osmosdr enabled components`.  If not, make sure [rtl-sdr](http://git.osmocom.org/rtl-sdr/) is installed correctly.
+
+    ```sh
+    $ make
+    $ sudo make install
+    $ sudo ldconfig
+    ```
+
 ## ADS-B
 
 - download and install [dump1090](https://github.com/antirez/dump1090)
