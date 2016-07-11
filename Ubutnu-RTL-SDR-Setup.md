@@ -1,5 +1,12 @@
 **Environment**: *VirtualBox guest (62-bit) running Ubuntu 16.04 Desktop*
 
+> An alternative method:
+>
+> ```sh
+> $ source <(curl http://www.sbrac.org/files/build-gnuradio)
+> ```
+>
+
 We'll be putting all the sdr-related things in a `~/sdr` directory.
 
 - create `sdr` directory
