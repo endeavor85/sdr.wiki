@@ -5,8 +5,8 @@ We'll be putting all the sdr-related things in a `~/sdr` directory.
 - create `sdr` directory
 
     ```sh
-    mkdir ~/sdr
-    cd ~/sdr
+    $ mkdir ~/sdr
+    $ cd ~/sdr
     ```
 
 ## RTL-SDR Setup
@@ -16,13 +16,13 @@ We'll be putting all the sdr-related things in a `~/sdr` directory.
 - install [libusb-1.0](http://www.libusb.org/wiki/libusb-1.0)
 
     ```sh
-    sudo apt install libusb-1.0
+    $ sudo apt install libusb-1.0
     ```
 
 - install [git](http://git-scm.com/)
 
     ```sh
-    sudo apt install git
+    $ sudo apt install git
     ```
 
 - download, build, and install [rtl-sdr](http://git.osmocom.org/rtl-sdr/)
@@ -52,7 +52,7 @@ We'll be putting all the sdr-related things in a `~/sdr` directory.
 > Reference: [GNU Radio](http://gnuradio.org/redmine/projects/gnuradio/wiki/InstallingGR)
 
 ```sh
-cd ~/sdr
+$ cd ~/sdr
 ```
 
 - install GNU Radio
@@ -60,7 +60,7 @@ cd ~/sdr
     > this takes a long time!
 
     ```sh
-    sudo apt-get install gnuradio
+    $ sudo apt install gnuradio
     ```
 
 ## ADS-B
@@ -68,27 +68,27 @@ cd ~/sdr
 - download and install [dump1090](https://github.com/antirez/dump1090)
 
     ```sh
-    cd ~/sdr
+    $ cd ~/sdr
     
     # clone git repository
-    git clone https://github.com/antirez/dump1090
+    $ git clone https://github.com/antirez/dump1090
 
     # install
-    cd dump1090
-    make
+    $ cd dump1090
+    $ make
     ```
 
 - run `dump1090`
 
     ```sh
     # normal mode
-    ./dump1090
+    $ ./dump1090
 
     # raw mode
-    ./dump1090 --raw
+    $ ./dump1090 --raw
 
     # interactive mode
-    ./dump1090 --interactive
+    $ ./dump1090 --interactive
     ```
 
 ## `pyrtlsdr` Setup
@@ -100,15 +100,15 @@ Python wrappers for `rtlsdr`.
 - download from GitHub
 
     ```sh
-    cd ~/sdr
-    git clone https://github.com/roger-/pyrtlsdr.git
+    $ cd ~/sdr
+    $ git clone https://github.com/roger-/pyrtlsdr.git
     ```
 
 - install
 
     ```sh
-    cd pyrtlsdr
-    sudo python setup.py install
+    $ cd pyrtlsdr
+    $ sudo python setup.py install
     ```
 
 ## `RTL-SDR Scanner` Setup
@@ -123,7 +123,7 @@ Dependencies:
 #### Run Scanner (with GUI)
 
 ````sh
-python ~/sdr/RTLSDR-Scanner/src/rtlsdr_scan.py
+$ python ~/sdr/RTLSDR-Scanner/src/rtlsdr_scan.py
 ````
 
 #
@@ -131,15 +131,15 @@ python ~/sdr/RTLSDR-Scanner/src/rtlsdr_scan.py
 - download from GitHub
 
     ```sh
-    cd ~/sdr
-    git clone https://github.com/EarToEarOak/RTLSDR-Scanner.git
+    $ cd ~/sdr
+    $ git clone https://github.com/EarToEarOak/RTLSDR-Scanner.git
     ```
 
 - install
 
     ```sh
-    cd RTLSDR-Scanner
-    sudo python setup.py install
+    $ cd RTLSDR-Scanner
+    $ sudo python setup.py install
     ```
 
 ----------
@@ -147,5 +147,5 @@ python ~/sdr/RTLSDR-Scanner/src/rtlsdr_scan.py
 - mount VM shared drive
 
     ```sh
-    sudo mount -t vboxsf SHARE_NAME ~/MOUNT_DIR
+    $ sudo mount -t vboxsf SHARE_NAME ~/MOUNT_DIR
     ```
