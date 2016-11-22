@@ -10,6 +10,14 @@ http://www.rtl-sdr.com
 - [ADS-B Decoder](https://github.com/bistromath/gr-air-modes)
 - [802.11 OFDM Receiver (pdf)](http://conferences.sigcomm.org/sigcomm/2013/papers/srif/p9.pdf)
 
+### Raspberry Pi
+
+- [Stratux](http://stratux.me/)
+
+### Android Apps
+
+- [SDR Touch](http://sdrtouch.com/)
+
 ### FCC Frequency Allocation
 
 - [Graphic](https://www.ntia.doc.gov/files/ntia/publications/2003-allochrt.pdf)
