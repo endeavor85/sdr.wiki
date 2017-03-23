@@ -9,6 +9,7 @@ http://www.rtl-sdr.com
 - [Setup rtl-sdr](http://sdr.osmocom.org/trac/wiki/rtl-sdr#rtl-sdr)
 - [ADS-B Decoder](https://github.com/bistromath/gr-air-modes)
 - [802.11 OFDM Receiver (pdf)](http://conferences.sigcomm.org/sigcomm/2013/papers/srif/p9.pdf)
+- [Various Decoders](https://github.com/daniestevez/gr-satellites)
 
 ### Raspberry Pi
 
