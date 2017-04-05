@@ -11,6 +11,10 @@ http://www.rtl-sdr.com
 - [802.11 OFDM Receiver (pdf)](http://conferences.sigcomm.org/sigcomm/2013/papers/srif/p9.pdf)
 - [Various Decoders](https://github.com/daniestevez/gr-satellites)
 
+### Windows
+
+- [Windows SDR Development](https://github.com/pothosware/PothosSDR)
+
 ### Raspberry Pi
 
 - [Stratux](http://stratux.me/)
